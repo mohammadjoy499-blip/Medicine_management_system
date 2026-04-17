@@ -1,0 +1,198 @@
+
+/* ================= BASE ================= */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    background: #eef3f8;
+}
+
+/* ================= LOGIN ================= */
+#authSection {
+    background: white;
+    padding: 30px;
+    width: 380px;
+    margin: auto;
+    margin-top: 80px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.titleBox h1 {
+    color: #2c3e50;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2980b9;
+}
+
+/* ================= DASHBOARD ================= */
+#mainDashboard {
+    display: none;
+}
+
+/* HEADER */
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+nav button {
+    width: auto;
+    margin: 5px;
+    padding: 8px 12px;
+}
+
+/* ================= COMMON SECTION STYLE ================= */
+section {
+    margin: 15px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* TABLE BASE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    color: white;
+    padding: 10px;
+}
+
+td {
+    text-align: center;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* =========================================================
+   💊 MEDICINES SECTION (GREEN - HEALTH THEME)
+========================================================= */
+#medicines {
+    background: #eafaf1;
+    border-left: 6px solid #27ae60;
+}
+
+#medicines h2 {
+    color: #27ae60;
+}
+
+#medicines th {
+    background: #27ae60;
+}
+
+#medicines button {
+    background: #27ae60;
+}
+
+#medicines button:hover {
+    background: #1e8449;
+}
+
+/* =========================================================
+   💰 SALES SECTION (BLUE - BILLING THEME)
+========================================================= */
+#sales {
+    background: #eaf2ff;
+    border-left: 6px solid #3498db;
+}
+
+#sales h2 {
+    color: #2980b9;
+}
+
+#sales th {
+    background: #3498db;
+}
+
+#sales button {
+    background: #3498db;
+}
+
+#sales button:hover {
+    background: #21618c;
+}
+
+/* BILL AREA */
+#sales form {
+    display: flex; 
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#sales form select,
+#sales form input {
+    flex: 1;
+}
+
+/* =========================================================
+   📊 DAILY REPORT (PURPLE - ANALYTICS THEME)
+========================================================= */
+#dailyReport {
+    background: #f4eaff;
+    border-left: 6px solid #8e44ad;
+}
+
+#dailyReport h2 {
+    color: #8e44ad;
+}
+
+#dailyReport th {
+    background: #8e44ad;
+}
+
+#dailyReport button {
+    background: #8e44ad;
+}
+
+#dailyReport button:hover {
+    background: #6c3483;
+}
+
+/* ================= DELETE BUTTON STYLE ================= */
+button[onclick*="delete"] {
+    background: #e74c3c !important;
+}
+
+button[onclick*="delete"]:hover {
+    background: #c0392b !important;
+}
+
+/* ================= NAV BUTTON FIX ================= */
+nav button {
+    background: white;
+    color: #2c3e50;
+    border-radius: 6px;
+}
+
+nav button:hover {
+    background: #ddd;
+}
